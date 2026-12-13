@@ -13,9 +13,9 @@
   - type: AccessReader
     access: [[ "CentralCommand" ]]
   - type: Clothing
-    sprite: _Starlight/Admeme/NTNC/Weapons/pulselmg.rsi
+    sprite: _Starlight/Admeme/NTNC/Weapons/pulselmg.rsi 
   - type: Item
-    size: Ginormous
+    size: Ginormous 
   - type: Gun
     selectedMode: FullAuto
     fireRate: 3
@@ -53,3 +53,51 @@
   - type: GunRequiresWield
   - type: GunHeat
     heatPerShot: 2500
+
+
+- type: entity
+  name: MK-II Alamo
+  parent: [BaseWeaponBattery, BaseGunWieldable, BaseCentcommContraband]
+  id: WeaponPulseRevolver
+  description: a prototype pulse revolver.
+  components:
+  - type: Appearance
+  - type: Sprite
+    sprite: _Starlight/Admeme/NTNC/Weapons/pulselmg.rsi #TBD update
+    layers:
+    - state: icon
+  - type: Lock
+  - type: AccessReader
+    access: [[ "CentralCommand" ]]
+  - type: Clothing
+    sprite: _Starlight/Admeme/NTNC/Weapons/pulselmg.rsi #TBD update
+  - type: Gun
+    selectedMode: SemiAuto
+    fireRate: 2.4
+    availableModes:
+      - SemiAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
+  - type: BatteryAmmoProvider
+    proto: RedLaserBeam
+    fireCost: 10
+  - type: BatteryWeaponFireModes
+    fireModes:
+    - proto: RedLaserBeam
+      fireCost: 10
+    - proto: DisablerBolt
+      fireCost: 5
+  - type: Battery
+    maxCharge: 1500
+    startingCharge: 1500
+  - type: BatterySelfRecharger
+    autoRechargeRate: 10
+  - type: ContainerContainer
+    containers:
+      firing_pin: !type:Container
+  - type: ContainerFill
+    containers:
+      firing_pin:
+      - FiringPinAdvancedLaser
+  - type: FiringPinHolder
+    supportedPins: [ AdvancedLaser ]
