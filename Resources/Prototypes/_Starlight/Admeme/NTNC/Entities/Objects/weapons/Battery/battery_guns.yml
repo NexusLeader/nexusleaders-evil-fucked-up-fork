@@ -54,7 +54,6 @@
   - type: GunHeat
     heatPerShot: 2500
 
-
 - type: entity
   name: MK-II Alamo
   parent: [BaseWeaponBattery, BaseGunWieldable, BaseCentcommContraband]
