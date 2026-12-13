@@ -83,7 +83,7 @@
   - type: BatteryWeaponFireModes
     fireModes:
     - proto: DestroyBeam
-      fireCost: 200
+      fireCost: 250
     - proto: TaserBolt
       fireCost: 40
   - type: Battery
